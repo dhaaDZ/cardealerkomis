@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cardealer Komis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Cardealer Komis</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#cars">Cars</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Find Your Dream Car</h2>
+    <p>Best deals on new and used cars</p>
+    <button onclick="showAlert()">Browse Cars</button>
+  </section>
+
+  <section id="cars">
+    <h2>Our Cars</h2>
+    <div class="car-list">
+      <div class="car-card">
+        <h3>Toyota Corolla</h3>
+        <p>Reliable & fuel efficient</p>
+      </div>
+      <div class="car-card">
+        <h3>BMW X5</h3>
+        <p>Luxury SUV</p>
+      </div>
+      <div class="car-card">
+        <h3>Volkswagen Golf</h3>
+        <p>Compact & stylish</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Cardealer Komis is your trusted partner in buying quality vehicles at the best prices.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return submitForm()">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Message"></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Cardealer Komis</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
